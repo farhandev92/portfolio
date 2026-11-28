@@ -72,4 +72,4 @@ The repository is deployed on **Vercel** — the live production website is publ
 **Farhan Ali Mahar**
 Software Engineering Student · University of Sindh, Jamshoro
 - GitHub: [farhandev92](https://github.com/farhandev92)
-- Email: farhanalimahar@gmail.com
+- Email: farhanmahar101@gmail.com
