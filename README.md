@@ -1,6 +1,6 @@
-# Farhan Ali Mahar — Professional IT Portfolio
+# Farhan Ali — Professional IT Portfolio
 
-A professional, responsive IT portfolio website for **Farhan Ali Mahar** — Web Developer (HTML · CSS · JavaScript), built as part of the *Professional IT Portfolio Development & Web Deployment* additional learning activity (Parallel and Distributed Computing, Department of Software Engineering, University of Sindh, Jamshoro).
+A professional, responsive IT portfolio website for **Farhan Ali** — Web Developer (HTML · CSS · JavaScript), built as part of the *Professional IT Portfolio Development & Web Deployment* additional learning activity (Parallel and Distributed Computing, Department of Software Engineering, University of Sindh, Jamshoro).
 
 🔗 **Live website:** https://farhanalimaharportfolio-pearl.vercel.app/
 
@@ -26,7 +26,7 @@ Everything is embedded inside `index.html` — the profile photo, the CV PDF, an
 | Embedded asset | How visitors use it |
 |---|---|
 | Profile photo | Displayed in the hero section |
-| CV (`CV_Farhan_Ali_Mahar.pdf`) | "View CV" opens it; "Download CV" saves it |
+| CV (`CV_Farhan_Ali.pdf`) | "View CV" opens it; "Download CV" saves it |
 | **oud.html** — Royal Oud Attars (multilingual perfume storefront) | "Open live project" → fullscreen viewer + open-in-new-tab |
 | **rubyweb.html** — 4D Ruby visualizer (WebGL) | Same |
 | **sodashpe.html** — Fizz & Pop (animated soda shop) | Same |
@@ -69,7 +69,7 @@ The repository is deployed on **Vercel** — the live production website is publ
 
 ## 👤 Author
 
-**Farhan Ali Mahar**
+**Farhan Ali**
 Software Engineering Student · University of Sindh, Jamshoro
 - GitHub: [farhandev92](https://github.com/farhandev92)
 - Email: farhanmahar101@gmail.com
